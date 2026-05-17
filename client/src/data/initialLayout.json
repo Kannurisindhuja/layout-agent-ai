@@ -1,0 +1,100 @@
+{
+  "rootNodes": ["artboard"],
+
+  "nodes": {
+    "artboard": {
+      "id": "artboard",
+      "type": "artboard",
+
+      "width": 1080,
+      "height": 1080,
+
+      "data": {
+        "backgroundColor": "#f5f5f5"
+      },
+
+      "children": [
+        "headline",
+        "product",
+        "offer"
+      ]
+    },
+
+    "headline": {
+      "id": "headline",
+      "name": "Headline",
+
+      "type": "text",
+
+      "x": 120,
+      "y": 100,
+
+      "width": 700,
+      "height": 100,
+
+      "nx": 0.11,
+      "ny": 0.09,
+
+      "nw": 0.64,
+      "nh": 0.09,
+
+      "data": {
+        "content":
+          "Luxury Comfort"
+      },
+
+      "style": {
+        "fontSize": 42,
+        "color": "#111111"
+      }
+    },
+
+    "product": {
+      "id": "product",
+      "name": "Product Image",
+
+      "type": "image",
+
+      "x": 290,
+      "y": 300,
+
+      "width": 500,
+      "height": 500,
+
+      "nx": 0.27,
+      "ny": 0.27,
+
+      "nw": 0.46,
+      "nh": 0.46,
+
+      "data": {
+        "content":
+          "product.png"
+      }
+    },
+
+    "offer": {
+      "id": "offer",
+      "name": "Offer Badge",
+
+      "type": "shape",
+
+      "x": 820,
+      "y": 180,
+
+      "width": 180,
+      "height": 180,
+
+      "nx": 0.76,
+      "ny": 0.16,
+
+      "nw": 0.16,
+      "nh": 0.16,
+
+      "data": {
+        "content":
+          "20% OFF"
+      }
+    }
+  }
+}

@@ -1,0 +1,168 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.app-container {
+  display: flex;
+  height: 100vh;
+}
+
+/* LEFT PANEL */
+
+.left-panel {
+  width: 35%;
+  background: white;
+  border-right: 1px solid #ddd;
+  padding: 20px;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+/* CHAT WINDOW */
+
+.chat-window {
+  flex: 1;
+
+  border: 1px solid #ddd;
+  border-radius: 12px;
+
+  background: #fafafa;
+
+  padding: 15px;
+
+  overflow-y: auto;
+}
+
+.message-row {
+  margin-bottom: 18px;
+}
+
+.message-role {
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 5px;
+}
+
+.message-bubble {
+  padding: 12px;
+  border-radius: 12px;
+  max-width: 80%;
+  line-height: 1.5;
+}
+
+.user-bubble {
+  background: #dbeafe;
+  margin-left: auto;
+}
+
+.assistant-bubble {
+  background: #eeeeee;
+}
+
+/* INPUT */
+
+.chat-input-container {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.chat-input {
+  flex: 1;
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+}
+
+.send-button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 14px 22px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.send-button:hover {
+  background: #1d4ed8;
+}
+
+/* RIGHT PANEL */
+
+.right-panel {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.section-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+/* JSON VIEWER */
+
+.json-viewer {
+  background: #111827;
+  color: #f9fafb;
+
+  border-radius: 12px;
+
+  padding: 20px;
+
+  overflow-x: auto;
+
+  margin-bottom: 25px;
+
+  max-height: 380px;
+}
+
+/* PREVIEW */
+
+.preview-container {
+  background: white;
+
+  border: 1px solid #ddd;
+
+  border-radius: 12px;
+
+  padding: 20px;
+
+  min-height: 500px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.preview-container {
+  background: white;
+
+  border: 1px solid #ddd;
+
+  border-radius: 12px;
+
+  padding: 20px;
+
+  min-height: 600px;
+
+  overflow: auto;
+}
